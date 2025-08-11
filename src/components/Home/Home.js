@@ -5,7 +5,7 @@ import TopTourPackages from './TopTourPackages';
 import Footer from '../Footer/Footer';
 function Home() {
     return ( 
-        <div>
+        <div style={{marginBottom:'5rem'}}>
             <CarouselImg/>
             <PopularDestinations/>
             <TopTourPackages/>

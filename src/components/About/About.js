@@ -5,7 +5,7 @@ import WhyChooseUs from './WhyChooseUs';
 import Footer from '../Footer/Footer';
 function About() {
     return ( 
-        <div>
+        <div style={{marginBottom:'5rem'}}>
             <Introduction/>
             <MissionVision/>
             <WhyChooseUs/>
