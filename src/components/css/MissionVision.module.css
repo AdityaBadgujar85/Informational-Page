@@ -1,0 +1,42 @@
+.missionSection {
+  background-color: white;
+  border-radius: 1rem;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.06);
+  margin-top: 1rem;
+}
+
+.heading {
+  font-size: 2.7rem;
+  font-weight: 700;
+  text-align: center;
+  color: #046169;
+  margin-bottom: 3rem;
+  position: relative;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 0.1rem solid #02474d ;
+  padding: 0.5rem;
+  border-radius: 1.2rem;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  background-color: #f1faff;
+}
+
+.title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 1.2rem;
+  color: #00796b;
+}
+
+.text {
+  font-size: 1.1rem;
+  color: #555;
+  line-height: 1.7;
+}

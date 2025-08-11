@@ -1,0 +1,17 @@
+.userImg img{
+   border: 1px solid black;
+   border-radius: 100%;
+   width: 80%;
+}
+
+.userInfo{
+    text-align: left;
+    padding-top: 2rem ;
+}
+
+h1{
+    color: #046169;
+}
+.userInfo h4{
+    color: #10898d;
+}

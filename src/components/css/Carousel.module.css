@@ -1,0 +1,23 @@
+.carouselImg {
+  width: 100%;
+  height: 40rem;
+  object-fit:cover;
+  transition: transform 0.3s ease-in-out;
+}
+
+.carouselImg:hover {
+  transform: scale(1.02);
+}
+
+/* Responsive height adjustments */
+@media (max-width: 768px) {
+  .carouselImg {
+    height: 20rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .carouselImg {
+    height: 20rem;
+  }
+}

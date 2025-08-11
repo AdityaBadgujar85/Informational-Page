@@ -1,0 +1,38 @@
+.introSection {
+  background: linear-gradient(135deg, #fff, #f4f7ff);
+  border-radius: 1rem;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.05);
+}
+
+.heading {
+  font-size: 2.8rem;
+  font-weight: bold;
+  color: #046169;
+  margin-bottom: 1rem;
+  position: relative;
+}
+strong{
+   color: #02474d;
+}
+
+.description {
+  font-size: 1.15rem;
+  color: #333;
+  margin-bottom: 1rem;
+  line-height: 1.7;
+}
+
+.introImg {
+  width: 100%;
+  border-radius: 1rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.introImg:hover {
+  transform: scale(1.03);
+}
+
+.textContent {
+  padding: 1rem;
+}
