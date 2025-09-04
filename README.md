@@ -38,4 +38,3 @@ You can check the deployed project here:
 
 ---
 
-## 📂 Project Structure
